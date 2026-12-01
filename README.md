@@ -38,10 +38,13 @@ approval of one to five exact IDs before acquisition. It then rebuilds the
 derived indexes and asks the sufficiency question again. Catalogue search,
 FTS5 search, and deterministic exports do not require an LLM.
 
-![yt-insights workflow: preview and acquire VTT sources, build the local catalogue and FTS5 index, assess coverage and freshness, ask whether evidence is sufficient, acquire only approved IDs, then use the corpus through the local web app, CLI, read-only MCP, Claude Code, or Codex.](docs/assets/yt-insights-workflow.jpg)
+![yt-insights workflow: confirm VTT collection, index local timestamped sources, assess evidence, decide whether it is sufficient or approve discovery and exact-ID acquisition, then reassess. Optional dossiers preserve sources and coverage limits.](docs/assets/yt-insights-workflow.png)
 
-The diagram reflects the shipped local workflow. Its reviewable branching
-version is available as [Mermaid source](docs/assets/cumulative-research-workflow.mmd).
+The diagram reflects the shipped local workflow. Dossier export is optional;
+coverage and discovery freshness are not source-quality verdicts. The
+[public brief, fact inventory and image provenance](docs/assets/yt-insights-workflow.provenance.md)
+record its scope. The detailed branching workflow remains available as
+[Mermaid source](docs/assets/cumulative-research-workflow.mmd).
 See the [delivery recap](docs/DELIVERY-RECAP.md) for every implemented surface
 and the [implementation status](docs/IMPLEMENTATION-STATUS.md) for SHA-bound
 test evidence and remaining external validation.

@@ -8,6 +8,14 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Changed
+
+- Replaced the main README workflow image with an ivory, graphite and orange
+  infographic covering local evidence, separate discovery and acquisition
+  decisions, optional dossiers, access surfaces and current limitations.
+  Preserved the public prompts, source-linked facts, generation provenance
+  and native renders alongside the existing Mermaid workflow.
+
 ### Added
 
 - Accepted critical source review design and implementation order for

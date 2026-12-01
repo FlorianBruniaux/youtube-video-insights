@@ -1,0 +1,100 @@
+Create ONE polished technical DATA INFOGRAPHIC for the public yt-insights Python project. Landscape 3:2 canvas. All visible text is ENGLISH. This is an explanatory engineering poster, not a decorative illustration.
+
+ART DIRECTION
+Warm ivory paper #F3F0E9, warm white cards #FBF9F4, near-black graphite #191B1D, charcoal #292C30, vivid orange #F97316. Strong condensed headings resembling Barlow Condensed, large clean IBM Plex Sans style body, IBM Plex Mono style filenames. Thin graphite outlines, modest corner radii, crisp hard offset shadows, small orange industrial brick markers on connectors. Subtle paper grain, generous margins and gutters, useful small graphite pencil sketches: subtitle document for collection, database and magnifier for indexing, human reviewing evidence for the decision, document bundle for outputs. No gradients, neon, blue, teal, purple, glossy 3D, stock imagery, invented badges or client branding. The HUMAN DECISION panel is the only saturated orange panel, with dark text. Other orange appears only in small bricks and thin connectors. Match the visual character of a contemporary paper engineering field guide.
+
+HIERARCHY AND COMPOSITION
+Finished publication, no construction annotations. A spacious header, then three equal cards across the top row: COLLECT, INDEX, ASSESS. Beneath them a wide orange HUMAN DECISION panel on the left and a separate OUTPUTS panel on the right. Beneath that, three equal refresh cards: DISCOVER, APPROVE, ACQUIRE. At the bottom three compact informational cards: ACCESS, OPTIONAL LLM, LIMITS. End with a source footer. Typography must remain comfortably readable when the entire image is displayed 1000 pixels wide. Use short lines and generous breathing room. No layout measurements, colour codes, guide labels or coordinates may be printed. Do not shrink the body into microtext. Use purposeful sketches in spare corners without competing with labels.
+
+CLOSED VISIBLE TEXT INVENTORY
+Each quoted string below appears exactly ONCE, except ordinary words may naturally recur inside different complete strings. Render only these strings, no extra labels, icon text or annotations. Do not print the instruction headings.
+
+Header eyebrow:
+"YT-INSIGHTS · LOCAL-FIRST RESEARCH"
+Main headline, huge, top left:
+"From YouTube subtitles to sourced research"
+Subtitle:
+"Search local evidence. You decide whether to add sources."
+
+Top left card:
+"01 · COLLECT"
+"Video, playlist or channel"
+"Preview, then confirm"
+"yt-dlp: VTT + metadata"
+
+Top centre card:
+"02 · INDEX"
+"Local SQLite catalog + FTS5"
+"Timestamped passages + source links"
+"No LLM needed for search"
+
+Top right card:
+"03 · ASSESS"
+"Research question + local evidence"
+"Coverage + discovery freshness"
+"No YouTube or LLM call here"
+
+Wide orange middle panel:
+"HUMAN DECISION"
+"Evidence sufficient?"
+"Yes: finish research"
+"Refresh: discover candidates"
+
+Middle right panel:
+"OUTPUTS"
+"Optional deterministic dossier"
+"dossier.md + manifest.json"
+"Sources, timestamps and coverage limits"
+
+Lower left refresh card:
+"04 · DISCOVER"
+"Only after a refresh decision"
+"Metadata only"
+"Up to 10 candidates"
+
+Lower centre refresh card:
+"05 · APPROVE"
+"You select 1 to 5 exact IDs"
+"Separate acquisition approval"
+"Or cancel / leave pending"
+
+Lower right refresh card:
+"06 · ACQUIRE"
+"Download only approved sources"
+"Refresh indexes after acquisition"
+"Then reassess and ask again"
+
+Bottom left informational card:
+"ACCESS"
+"CLI + local web app (FR/EN)"
+"Read-only MCP for Claude Code / Codex"
+"Web server: 127.0.0.1"
+
+Bottom centre informational card:
+"OPTIONAL LLM"
+"Local or cloud analysis"
+"JSON insights + Markdown reports"
+"Shorts suggestions from transcripts"
+
+Bottom right informational card:
+"LIMITS"
+"Existing subtitles, no audio transcription"
+"Coverage is not a quality verdict"
+"Dossiers stay outside source indexes"
+
+Footer:
+"github.com/FlorianBruniaux/youtube-video-insights"
+
+EXACT CONNECTOR INVENTORY
+The diagram is ACYCLIC. Exactly seven directed arrows, each with a single arrowhead. No return arrows or loops. The reassessment is described in the ACQUIRE text only; never draw a loop that implies repeated downloading.
+One rightward arrow from COLLECT to INDEX.
+One rightward arrow from INDEX to ASSESS.
+One clean elbow arrow from the bottom of ASSESS to the top of HUMAN DECISION, avoiding the OUTPUTS panel and all labels.
+One rightward arrow from HUMAN DECISION to OUTPUTS, starting adjacent to the existing text "Yes: finish research". Do not repeat that text on the arrow.
+One downward arrow from HUMAN DECISION to DISCOVER, starting adjacent to the existing text "Refresh: discover candidates". Do not repeat that text on the arrow.
+One rightward arrow from DISCOVER to APPROVE.
+One rightward arrow from APPROVE to ACQUIRE. This arrow starts from the approved-ID part of APPROVE, not its cancellation line.
+No connector originates from "Or cancel / leave pending". No connector leaves OUTPUTS or ACQUIRE. The three bottom informational cards have no connectors. Do not connect outputs back into source indexes. No extra arrows in sketches or icons.
+
+FACTUAL SCOPE
+The top row assumes a user-confirmed initial corpus acquisition and prepared local indexes. Cumulative sessions assess those local indexes first. Refresh consent authorizes metadata discovery; a separate exact-ID selection authorizes acquisition. The Yes branch finishes the session and can produce an optional dossier; do not imply that export is mandatory. The OUTPUTS card describes that available export, not an automatic write. OPTIONAL LLM is a separate capability, not a prerequisite for local search, assessment or dossier export. Human sufficiency decisions are not automated source-quality scoring. No hosted service, automatic quality filter, audio transcription, vector search or paper federation is shown. No invented measurements, success rates, absolute completeness promises, names, initials, badges, logos or watermark. Everything needed is public and included in this brief; do not browse or invent.
