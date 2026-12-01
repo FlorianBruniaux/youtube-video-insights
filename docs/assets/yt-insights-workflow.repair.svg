@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1264" height="848" viewBox="0 0 1264 848">
+  <title>YT Insights workflow, locally corrected Gemini render</title>
+  <desc>The native second Gemini image is preserved. Three texture patches remove a connector starting at the question, an extra approval connector, and arrows in the collection sketch. A single elbow joins the sufficient answer to the original output connector. The collection sketch is redrawn without arrows or text.</desc>
+  <defs>
+    <image id="native" xlink:href="originals/yt-insights-workflow.attempt-2.rejected.jpg" width="1264" height="848"/>
+    <clipPath id="question-line"><rect x="516" y="440" width="235" height="15"/></clipPath>
+    <clipPath id="extra-approval-line"><rect x="706" y="628" width="163" height="16"/></clipPath>
+  </defs>
+  <use xlink:href="#native"/>
+  <!-- Copy adjacent blank texture. Preserve the native image and its dimensions. -->
+  <g clip-path="url(#question-line)"><use xlink:href="#native" y="-17"/></g>
+  <g clip-path="url(#extra-approval-line)"><use xlink:href="#native" y="-19"/></g>
+  <svg x="318" y="227" width="83" height="88" viewBox="289 227 22 88" preserveAspectRatio="none">
+    <use xlink:href="#native"/>
+  </svg>
+  <!-- The existing output arrowhead and orange border marker remain unchanged. -->
+  <path d="M 518 468 H 728 V 447 H 751" fill="none" stroke="#191B1D" stroke-width="1.4" stroke-linejoin="round"/>
+  <!-- A small useful document sketch, without any text or directed connectors. -->
+  <g fill="none" stroke="#555450" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 343 240 L 378 240 L 388 250 L 388 301 L 343 301 Z" stroke="#85837c"/>
+    <path d="M 337 234 L 371 234 L 382 245 L 382 295 L 337 295 Z" fill="#F7F5EE"/>
+    <path d="M 371 234 V 245 H 382"/>
+    <path d="M 345 252 L 373 252 M 345 260 L 373 260 M 345 268 L 373 268 M 345 276 L 368 276 M 345 284 L 363 284"/>
+    <path d="M 339 297 L 382 297 M 345 303 L 389 303" stroke="#99968d" stroke-width="0.7"/>
+  </g>
+</svg>

@@ -1,0 +1,53 @@
+{
+  "source_commit": "c64f2bc8efdf79f0df4b6e101b301c46a4ecf17e",
+  "generation_date": "2026-12-01",
+  "model_requested": "gemini-3-pro-image",
+  "aspect_argument": "3:2",
+  "generation_calls": 2,
+  "successful_final_image_responses": 2,
+  "api_errors": 0,
+  "rejected_images": 2,
+  "image_output_usd_estimate": 0.268,
+  "billing_verified": false,
+  "actual_billed_usage": "UNKNOWN",
+  "automatic_attempt_ceiling": 2,
+  "integration_status": "integrated_in_readme",
+  "attempts": [
+    {
+      "attempt": 1,
+      "status": "rejected",
+      "prompt": "prompts/yt-insights-workflow.attempt-1.en.txt",
+      "native_file": "originals/yt-insights-workflow.attempt-1.rejected.jpg",
+      "native_mime": "image/jpeg",
+      "native_width": 1264,
+      "native_height": 848,
+      "prompt_sha256": "f27388330a51fa5d5f54fef27be7e1e5fd01896075ab59ea430941a6cbbe996e",
+      "native_sha256": "22301724c68f79dacb80722d5f9fc1d1fe32b1c22130aebee7693415a3306b20"
+    },
+    {
+      "attempt": 2,
+      "status": "rejected",
+      "prompt": "prompts/yt-insights-workflow.en.txt",
+      "native_file": "originals/yt-insights-workflow.attempt-2.rejected.jpg",
+      "native_mime": "image/jpeg",
+      "native_width": 1264,
+      "native_height": 848,
+      "prompt_sha256": "443cdd81bae29a6f7f7a1ca931e54774c2a34c162172d264f9c81d345f69b143",
+      "native_sha256": "17c78ed58d8ef698c520cc86789c54bd421e8983574027b77b17723610d4d2f1"
+    }
+  ],
+  "accepted_native_responses": 0,
+  "accepted_delivery_assets": 1,
+  "delivery": {
+    "status": "accepted_after_local_correction",
+    "source_attempt": 2,
+    "file": "yt-insights-workflow.png",
+    "mime": "image/png",
+    "width": 1264,
+    "height": 848,
+    "repair_source": "yt-insights-workflow.repair.svg",
+    "additional_generation_calls": 0,
+    "sha256": "2ae525eaf5c6701cb76ed88398959d1993dcb706de9f671cad162d7c8001d6d5",
+    "repair_source_sha256": "c912b649af81158079514a384519a8d4b40f7ab4fb4f05b03de9db67bf878db3"
+  }
+}
